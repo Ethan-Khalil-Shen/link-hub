@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest an idea for Imperial Hub
+about: Suggest an idea for LinkHub
 title: "[Feature]: "
 labels: enhancement
 ---

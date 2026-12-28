@@ -1,4 +1,4 @@
-# Imperial Hub
+# LinkHub
 
 <p align="center"><em>A frosted-glass panel of quick links on your Mac desktop.</em></p>
 
@@ -8,11 +8,11 @@
   <img alt="License: All rights reserved" src="https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey">
 </p>
 
-> **About this repository.** This is the official showcase, documentation, release and feedback repository for Imperial Hub. The application's source code is private and proprietary and is not included here.
+> **About this repository.** This is the official showcase, documentation, release and feedback repository for LinkHub. The application's source code is private and proprietary and is not included here.
 
 > [TODO: add screenshot] — the desktop link panel and the manager window.
 
-Imperial Hub is a native macOS menu bar app, built with SwiftUI and AppKit. It places a frosted-glass panel of grouped shortcut links on the desktop, so frequently used websites open with a single click. The panel stays on the desktop, behind all windows, so it never covers what you are working on. It does not require Accessibility, Screen Recording or any other system permission.
+LinkHub is a native macOS menu bar app, built with SwiftUI and AppKit. It places a frosted-glass panel of grouped shortcut links on the desktop, so frequently used websites open with a single click. The panel stays on the desktop, behind all windows, so it never covers what you are working on. It does not require Accessibility, Screen Recording or any other system permission.
 
 ## Features
 
@@ -57,7 +57,7 @@ Imperial Hub is a native macOS menu bar app, built with SwiftUI and AppKit. It p
 
 ## Feedback
 
-Found a bug or have an idea? Please [open an issue](https://github.com/Ethan-Khalil-Shen/imperial-hub/issues/new/choose).
+Found a bug or have an idea? Please [open an issue](https://github.com/Ethan-Khalil-Shen/link-hub/issues/new/choose).
 
 ## License
 

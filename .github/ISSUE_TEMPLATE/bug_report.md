@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a problem with Imperial Hub
+about: Report a problem with LinkHub
 title: "[Bug]: "
 labels: bug
 ---
@@ -21,7 +21,7 @@ What you expected to happen.
 If applicable, add screenshots to help explain the problem. Please hide any personal information before uploading.
 
 **Environment**
-- Imperial Hub version:
+- LinkHub version:
 - macOS version:
 - Mac model (Apple silicon / Intel):
 
