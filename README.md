@@ -10,7 +10,7 @@
 
 > **About this repository.** This is the official showcase, documentation, release and feedback repository for LinkHub. The application's source code is private and proprietary and is not included here.
 
-> [TODO: add screenshot] — the desktop link panel and the manager window.
+> Screenshots coming soon — the desktop link panel and the manager window.
 
 LinkHub is a native macOS menu bar app, built with SwiftUI and AppKit. It places a frosted-glass panel of grouped shortcut links on the desktop, so frequently used websites open with a single click. The panel stays on the desktop, behind all windows, so it never covers what you are working on. It does not require Accessibility, Screen Recording or any other system permission.
 
@@ -53,7 +53,7 @@ LinkHub is a native macOS menu bar app, built with SwiftUI and AppKit. It places
 
 ## Download
 
-> [TODO: add download link] — release builds will be published on this repository's Releases page.
+> Coming soon — release builds will be published on this repository's Releases page.
 
 ## Feedback
 
